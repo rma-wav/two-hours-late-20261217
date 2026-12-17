@@ -1,0 +1,11 @@
+{
+  "name": "two-hours-late-20261217",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "One excuse text to the boss after oversleeping two hours, written deterministically to /output/entry.txt.",
+  "scripts": {
+    "start": "node --experimental-strip-types main.ts"
+  }
+}
